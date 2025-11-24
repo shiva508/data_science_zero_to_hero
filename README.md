@@ -1,2 +1,2 @@
-# data_science_zero_to_hero
-data_science_zero_to_hero
+# Probability
+### We often ask questions that involve uncertainty, such as "What is the chance of rain tomorrow?" or "How likely is it that a new product will succeed in the market?" Probability is the branch of mathematics that helps us quantify and analyze this uncertainty.
